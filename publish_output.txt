@@ -1,2 +1,2 @@
-Published: lease-renewals-rent-increases-arizona -> blog/lease-renewals-rent-increases-arizona.html
-Queue remaining: 7
+Published: hoa-rules-rental-properties-arizona -> blog/hoa-rules-rental-properties-arizona.html
+Queue remaining: 6
