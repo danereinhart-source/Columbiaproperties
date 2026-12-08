@@ -1,2 +1,2 @@
-Published: hoa-rules-rental-properties-arizona -> blog/hoa-rules-rental-properties-arizona.html
-Queue remaining: 6
+Published: late-rent-arizona-landlords -> blog/late-rent-arizona-landlords.html
+Queue remaining: 5
