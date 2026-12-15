@@ -1,2 +1,2 @@
-Published: late-rent-arizona-landlords -> blog/late-rent-arizona-landlords.html
-Queue remaining: 5
+Published: northern-arizona-rental-property-guide -> blog/northern-arizona-rental-property-guide.html
+Queue remaining: 4
