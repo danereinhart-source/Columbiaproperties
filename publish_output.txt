@@ -1,2 +1,2 @@
-Published: northern-arizona-rental-property-guide -> blog/northern-arizona-rental-property-guide.html
-Queue remaining: 4
+Published: tucson-rental-property-guide -> blog/tucson-rental-property-guide.html
+Queue remaining: 3
