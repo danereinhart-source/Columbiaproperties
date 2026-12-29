@@ -1,2 +1,3 @@
-Published: tucson-rental-property-guide -> blog/tucson-rental-property-guide.html
-Queue remaining: 3
+Published: rent-ready-upgrades-best-roi-phoenix -> blog/rent-ready-upgrades-best-roi-phoenix.html
+Queue remaining: 2
+::warning::Blog queue is running low (2 left). Ask Claude to refill it.
